@@ -8,12 +8,22 @@
     "start": "next start"
   },
   "dependencies": {
+    "@floating-ui/react": "^0.27.16",
+    "@react-three/drei": "^10.7.7",
+    "@react-three/fiber": "^9.4.2",
+    "@reduxjs/toolkit": "^2.11.2",
+    "axios": "^1.13.2",
+    "js-cookie": "^3.0.5",
     "next": "16.0.8",
     "react": "19.2.1",
-    "react-dom": "19.2.1"
+    "react-colorful": "^5.6.1",
+    "react-dom": "19.2.1",
+    "react-redux": "^9.2.0",
+    "three": "^0.181.2"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
+    "@types/js-cookie": "^3.0.6",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
